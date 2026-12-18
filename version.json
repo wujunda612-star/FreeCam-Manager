@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026.10.10.1",
-  "updatedAt": "2026-10-10T10:51:22.618Z",
-  "termCount": 242,
-  "sha256": "4ad1461a75527b3520f15ccefc39e825ed8a041ca6501955d02c59202985cc2a",
+  "version": "2026.12.18.2",
+  "updatedAt": "2026-12-18T04:30:00Z",
+  "termCount": 1329,
+  "sha256": "24bba71313253334688dc2c7b8b67e4756811790ebb4071a353725efb39b49fc",
   "termsFile": "FilenameTerms.json"
 }

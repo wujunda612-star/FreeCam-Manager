@@ -1,5 +1,289 @@
 [
   {
+    "from": "MultiCamera",
+    "to": "多机位"
+  },
+  {
+    "from": "FirstPerson",
+    "to": "第一人称"
+  },
+  {
+    "from": "NativeWorldStop",
+    "to": "原生世界暂停"
+  },
+  {
+    "from": "NativeWorldStopLogCheck",
+    "to": "原生世界暂停日志检查"
+  },
+  {
+    "from": "F9Freeze",
+    "to": "F9冻结"
+  },
+  {
+    "from": "DofMatch",
+    "to": "景深匹配"
+  },
+  {
+    "from": "DOFEdgeDiag",
+    "to": "景深边缘诊断"
+  },
+  {
+    "from": "CameraBinding",
+    "to": "相机绑定"
+  },
+  {
+    "from": "AutofocusCapture",
+    "to": "自动对焦拍摄"
+  },
+  {
+    "from": "Fisheye",
+    "to": "鱼眼"
+  },
+  {
+    "from": "GazeTarget",
+    "to": "视线点"
+  },
+  {
+    "from": "HideUI_Lifecycle",
+    "to": "隐藏界面_生命周期"
+  },
+  {
+    "from": "LogCleanup",
+    "to": "日志清理"
+  },
+  {
+    "from": "StartupHang",
+    "to": "启动卡死"
+  },
+  {
+    "from": "LayerManager_BattleInfo",
+    "to": "层级管理器_战斗信息"
+  },
+  {
+    "from": "LayerManager_BattleInfo_Boss",
+    "to": "层级管理器_战斗信息_首领"
+  },
+  {
+    "from": "LayerManager_BattleInfo_Elite",
+    "to": "层级管理器_战斗信息_精英"
+  },
+  {
+    "from": "WorldStreaming",
+    "to": "世界流送"
+  },
+  {
+    "from": "DepthOutput",
+    "to": "深度输出"
+  },
+  {
+    "from": "Maintenance",
+    "to": "维护"
+  },
+  {
+    "from": "LensRange",
+    "to": "镜头参数范围"
+  },
+  {
+    "from": "MotionSequencer",
+    "to": "运镜序列器"
+  },
+  {
+    "from": "DepthProduct",
+    "to": "深度产品化"
+  },
+  {
+    "from": "HighResPhoto",
+    "to": "高分辨率拍照"
+  },
+  {
+    "from": "SceneDepth",
+    "to": "场景深度"
+  },
+  {
+    "from": "FrameAnchor",
+    "to": "帧锚点"
+  },
+  {
+    "from": "PureModeConfirm",
+    "to": "纯净模式确认"
+  },
+  {
+    "from": "PureMode",
+    "to": "纯净模式"
+  },
+  {
+    "from": "HideUI",
+    "to": "隐藏界面"
+  },
+  {
+    "from": "NativeRegistry",
+    "to": "原生注册机制"
+  },
+  {
+    "from": "CleanCapture",
+    "to": "纯净拍摄"
+  },
+  {
+    "from": "CustomSceneLighting",
+    "to": "自定义场景灯光"
+  },
+  {
+    "from": "DirectorWorkspace",
+    "to": "导演台工作区"
+  },
+  {
+    "from": "FocusInputManager",
+    "to": "对焦输入管理器"
+  },
+  {
+    "from": "GamepadControl",
+    "to": "手柄控制"
+  },
+  {
+    "from": "GamepadFirewall",
+    "to": "手柄输入防火墙"
+  },
+  {
+    "from": "HUDResidual",
+    "to": "HUD残留"
+  },
+  {
+    "from": "LayerManagerUI",
+    "to": "图层管理界面"
+  },
+  {
+    "from": "BattleInfo",
+    "to": "战斗信息"
+  },
+  {
+    "from": "BattleInfoFamily",
+    "to": "战斗信息族"
+  },
+  {
+    "from": "BattleInfoLifecycle",
+    "to": "战斗信息生命周期"
+  },
+  {
+    "from": "BattleInfoUpstream",
+    "to": "战斗信息上游识别"
+  },
+  {
+    "from": "BattleInfoVisual",
+    "to": "战斗信息可视层"
+  },
+  {
+    "from": "GlobalUI",
+    "to": "全局界面"
+  },
+  {
+    "from": "UIDHider",
+    "to": "UID隐藏器"
+  },
+  {
+    "from": "SharedQueueBroker",
+    "to": "共享队列代理"
+  },
+  {
+    "from": "ReadbackBridge",
+    "to": "回读桥接"
+  },
+  {
+    "from": "SourceCheckpoint",
+    "to": "源码检查点"
+  },
+  {
+    "from": "OfflineValidation",
+    "to": "离线验证"
+  },
+  {
+    "from": "LinearDepth",
+    "to": "线性深度"
+  },
+  {
+    "from": "PixelExport",
+    "to": "像素导出"
+  },
+  {
+    "from": "MergeCheckpoint",
+    "to": "合并检查点"
+  },
+  {
+    "from": "SourceOnly",
+    "to": "仅源码"
+  },
+  {
+    "from": "IntegratedSource",
+    "to": "集成源码"
+  },
+  {
+    "from": "ArchiveLifecycle",
+    "to": "归档生命周期"
+  },
+  {
+    "from": "AutoClassify",
+    "to": "自动分类"
+  },
+  {
+    "from": "LibraryLifecycle",
+    "to": "资料库生命周期"
+  },
+  {
+    "from": "PhotoOverlay",
+    "to": "拍照叠加层"
+  },
+  {
+    "from": "FlightAdapt",
+    "to": "飞行适配"
+  },
+  {
+    "from": "HighResPhoto_SceneDepth",
+    "to": "高分辨率拍照_场景深度"
+  },
+  {
+    "from": "HighResPhoto_Depth",
+    "to": "高分辨率拍照_深度"
+  },
+  {
+    "from": "HighResPhoto_HDR",
+    "to": "高分辨率拍照_HDR"
+  },
+  {
+    "from": "LayerManagerUI_HideUI",
+    "to": "图层管理界面_隐藏界面"
+  },
+  {
+    "from": "LayerManagerUI_HideUI_NativeRegistry",
+    "to": "图层管理界面_隐藏界面_原生注册机制"
+  },
+  {
+    "from": "LayerManagerUI_PureModeConfirm",
+    "to": "图层管理界面_纯净模式确认"
+  },
+  {
+    "from": "LayerManagerUI_BattleInfo",
+    "to": "图层管理界面_战斗信息"
+  },
+  {
+    "from": "LayerManagerUI_BattleInfoFamily",
+    "to": "图层管理界面_战斗信息族"
+  },
+  {
+    "from": "LayerManagerUI_BattleInfoLifecycle",
+    "to": "图层管理界面_战斗信息生命周期"
+  },
+  {
+    "from": "LayerManagerUI_BattleInfoUpstream",
+    "to": "图层管理界面_战斗信息上游识别"
+  },
+  {
+    "from": "LayerManagerUI_BattleInfoVisual",
+    "to": "图层管理界面_战斗信息可视层"
+  },
+  {
+    "from": "LayerManagerUI_GlobalUI",
+    "to": "图层管理界面_全局界面"
+  },
+  {
     "from": "RuntimeConsumer",
     "to": "运行时消费端"
   },
@@ -966,5 +1250,4069 @@
   {
     "from": "Bone",
     "to": "骨骼"
+  },
+  {
+    "from": "NativeWeather",
+    "to": "常规天气"
+  },
+  {
+    "from": "PlotWeather",
+    "to": "剧情天气"
+  },
+  {
+    "from": "StoryWeather",
+    "to": "剧情天气"
+  },
+  {
+    "from": "WeatherGroupId",
+    "to": "天气组编号"
+  },
+  {
+    "from": "WeatherGroup",
+    "to": "天气组"
+  },
+  {
+    "from": "WeatherDataAsset",
+    "to": "天气数据资源"
+  },
+  {
+    "from": "AreaInfo",
+    "to": "区域信息"
+  },
+  {
+    "from": "AreaId",
+    "to": "区域编号"
+  },
+  {
+    "from": "AreaMapping",
+    "to": "区域映射"
+  },
+  {
+    "from": "WeatherMapping",
+    "to": "天气映射"
+  },
+  {
+    "from": "WeatherTransition",
+    "to": "天气过渡"
+  },
+  {
+    "from": "WeatherBlend",
+    "to": "天气混合"
+  },
+  {
+    "from": "WeatherRestore",
+    "to": "天气恢复"
+  },
+  {
+    "from": "WeatherOverride",
+    "to": "天气覆盖"
+  },
+  {
+    "from": "WeatherOccupancy",
+    "to": "天气占用"
+  },
+  {
+    "from": "CloudOcclusion",
+    "to": "云层遮挡"
+  },
+  {
+    "from": "LightShaft",
+    "to": "光束"
+  },
+  {
+    "from": "LightBeam",
+    "to": "光束"
+  },
+  {
+    "from": "Jinzhou",
+    "to": "今州"
+  },
+  {
+    "from": "BlackShores",
+    "to": "黑海岸"
+  },
+  {
+    "from": "RaymarchCloud",
+    "to": "光线步进云层"
+  },
+  {
+    "from": "GlobalGI",
+    "to": "全局光照入口"
+  },
+  {
+    "from": "ToonBaseFFTPost",
+    "to": "卡通后处理基础层"
+  },
+  {
+    "from": "CharacterLighting",
+    "to": "角色打灯"
+  },
+  {
+    "from": "CustomLighting",
+    "to": "自定义打灯"
+  },
+  {
+    "from": "CustomCharacterLighting",
+    "to": "自定义角色灯光"
+  },
+  {
+    "from": "CharacterSetting",
+    "to": "角色灯光设置"
+  },
+  {
+    "from": "GISetting",
+    "to": "全局光照设置"
+  },
+  {
+    "from": "LightHorizontalAngle",
+    "to": "灯光水平角度"
+  },
+  {
+    "from": "CharacterMainLightColor",
+    "to": "角色主光颜色"
+  },
+  {
+    "from": "CharacterAmbientColor",
+    "to": "角色环境光颜色"
+  },
+  {
+    "from": "CharacterRimColor",
+    "to": "角色轮廓光颜色"
+  },
+  {
+    "from": "CustomCharacterLightingIntensity",
+    "to": "自定义角色光照强度"
+  },
+  {
+    "from": "MainLight",
+    "to": "主光"
+  },
+  {
+    "from": "AmbientLight",
+    "to": "环境光"
+  },
+  {
+    "from": "RimLight",
+    "to": "轮廓光"
+  },
+  {
+    "from": "Photolight",
+    "to": "拍照灯光"
+  },
+  {
+    "from": "PhotoNew",
+    "to": "新版拍照模式"
+  },
+  {
+    "from": "HSV",
+    "to": "色相饱和度明度"
+  },
+  {
+    "from": "Highlight",
+    "to": "高光"
+  },
+  {
+    "from": "Shadow",
+    "to": "阴影"
+  },
+  {
+    "from": "Direction",
+    "to": "方向"
+  },
+  {
+    "from": "LightIntensity",
+    "to": "灯光强度"
+  },
+  {
+    "from": "LightDirection",
+    "to": "灯光方向"
+  },
+  {
+    "from": "LightColor",
+    "to": "灯光颜色"
+  },
+  {
+    "from": "LightRig",
+    "to": "布光系统"
+  },
+  {
+    "from": "WorldLighting",
+    "to": "世界灯光"
+  },
+  {
+    "from": "CharacterLight",
+    "to": "角色灯光"
+  },
+  {
+    "from": "PhotoLighting",
+    "to": "拍照打灯"
+  },
+  {
+    "from": "BP_CameraEffect",
+    "to": "相机效果蓝图"
+  },
+  {
+    "from": "AnamorphicRatio",
+    "to": "变形倍率"
+  },
+  {
+    "from": "AnamorphicScale",
+    "to": "变形倍率"
+  },
+  {
+    "from": "AnamorphicWide",
+    "to": "变形宽银幕"
+  },
+  {
+    "from": "AnamorphicWidescreen",
+    "to": "变形宽银幕"
+  },
+  {
+    "from": "AspectRatio",
+    "to": "画面宽高比"
+  },
+  {
+    "from": "FrameAspect",
+    "to": "画幅比例"
+  },
+  {
+    "from": "CinematicMode",
+    "to": "电影模式"
+  },
+  {
+    "from": "CinematicCamera",
+    "to": "电影相机"
+  },
+  {
+    "from": "FreeCamera",
+    "to": "自由相机"
+  },
+  {
+    "from": "FreeCamCore",
+    "to": "自由相机核心"
+  },
+  {
+    "from": "FreeCamController",
+    "to": "自由相机控制器"
+  },
+  {
+    "from": "FocalLength",
+    "to": "镜头焦距"
+  },
+  {
+    "from": "FOV",
+    "to": "视角"
+  },
+  {
+    "from": "FieldOfView",
+    "to": "视场角"
+  },
+  {
+    "from": "CameraPosition",
+    "to": "相机位置"
+  },
+  {
+    "from": "CameraRotation",
+    "to": "相机旋转"
+  },
+  {
+    "from": "CameraTransform",
+    "to": "相机变换"
+  },
+  {
+    "from": "CameraSubmitHook",
+    "to": "相机提交钩子"
+  },
+  {
+    "from": "CameraEffect",
+    "to": "相机效果"
+  },
+  {
+    "from": "CameraCollision",
+    "to": "相机碰撞"
+  },
+  {
+    "from": "PhotoCapture",
+    "to": "拍照采集"
+  },
+  {
+    "from": "Screenshot",
+    "to": "屏幕截图"
+  },
+  {
+    "from": "HUD",
+    "to": "界面信息叠层"
+  },
+  {
+    "from": "Overlay",
+    "to": "悬浮覆盖层"
+  },
+  {
+    "from": "ClientRect",
+    "to": "客户区矩形"
+  },
+  {
+    "from": "UIHidden",
+    "to": "隐藏界面"
+  },
+  {
+    "from": "UICapture",
+    "to": "界面采集"
+  },
+  {
+    "from": "FocusTarget",
+    "to": "对焦目标"
+  },
+  {
+    "from": "FocusTracking",
+    "to": "对焦跟踪"
+  },
+  {
+    "from": "AutoFocus",
+    "to": "自动对焦"
+  },
+  {
+    "from": "DepthOfField",
+    "to": "景深"
+  },
+  {
+    "from": "DepthBlur",
+    "to": "景深虚化"
+  },
+  {
+    "from": "Bokeh",
+    "to": "焦外散景"
+  },
+  {
+    "from": "SightLockNode",
+    "to": "视线锁定节点"
+  },
+  {
+    "from": "EyeOnlyAF",
+    "to": "仅眼睛自动对焦"
+  },
+  {
+    "from": "EyeTracking",
+    "to": "眼球跟踪"
+  },
+  {
+    "from": "HeadTracking",
+    "to": "头部跟踪"
+  },
+  {
+    "from": "Bip001Head",
+    "to": "头部骨骼"
+  },
+  {
+    "from": "FAnimNode_SightLock",
+    "to": "视线锁定动画节点"
+  },
+  {
+    "from": "WorldStopControl",
+    "to": "世界暂停控制"
+  },
+  {
+    "from": "FreezeFrame",
+    "to": "画面冻结"
+  },
+  {
+    "from": "TimeFreeze",
+    "to": "时间冻结"
+  },
+  {
+    "from": "TimeDilation",
+    "to": "时间膨胀"
+  },
+  {
+    "from": "TimeLink",
+    "to": "时间联动"
+  },
+  {
+    "from": "TimeLinkRelease",
+    "to": "时间联动释放"
+  },
+  {
+    "from": "RestoreState",
+    "to": "恢复状态"
+  },
+  {
+    "from": "CleanupPASS",
+    "to": "清理通过"
+  },
+  {
+    "from": "CleanupFail",
+    "to": "清理失败"
+  },
+  {
+    "from": "Cleanup",
+    "to": "清理"
+  },
+  {
+    "from": "BuildId",
+    "to": "构建标识"
+  },
+  {
+    "from": "ForBuildId",
+    "to": "关联构建标识"
+  },
+  {
+    "from": "BuildIdentity",
+    "to": "构建身份"
+  },
+  {
+    "from": "BuildManifestJson",
+    "to": "构建清单文件"
+  },
+  {
+    "from": "BUILD_MANIFEST",
+    "to": "构建清单"
+  },
+  {
+    "from": "FullRuntime",
+    "to": "完整运行包"
+  },
+  {
+    "from": "FullSourceCode",
+    "to": "完整源代码"
+  },
+  {
+    "from": "SourcePackage",
+    "to": "源码包"
+  },
+  {
+    "from": "RuntimePackage",
+    "to": "运行包"
+  },
+  {
+    "from": "ResultPackage",
+    "to": "结果包"
+  },
+  {
+    "from": "TestPackage",
+    "to": "测试包"
+  },
+  {
+    "from": "ManifestCheck",
+    "to": "清单校验"
+  },
+  {
+    "from": "PackageValidation",
+    "to": "安装包验证"
+  },
+  {
+    "from": "Compatibility",
+    "to": "兼容性"
+  },
+  {
+    "from": "HotUpdateCompatibility",
+    "to": "热更新兼容"
+  },
+  {
+    "from": "HotUpdate",
+    "to": "热更新"
+  },
+  {
+    "from": "CurrentBuild",
+    "to": "当前游戏构建"
+  },
+  {
+    "from": "CurrentVersion",
+    "to": "当前版本"
+  },
+  {
+    "from": "VersionDiff",
+    "to": "版本差分"
+  },
+  {
+    "from": "BinaryDiff",
+    "to": "二进制差分"
+  },
+  {
+    "from": "StaticAnchor",
+    "to": "静态锚点"
+  },
+  {
+    "from": "DynamicAnchor",
+    "to": "动态锚点"
+  },
+  {
+    "from": "RuntimeAnchor",
+    "to": "运行时锚点"
+  },
+  {
+    "from": "AddressMigration",
+    "to": "地址迁移"
+  },
+  {
+    "from": "AnchorMigration",
+    "to": "锚点迁移"
+  },
+  {
+    "from": "OffsetMigration",
+    "to": "偏移迁移"
+  },
+  {
+    "from": "OfflineScanner",
+    "to": "离线扫描器"
+  },
+  {
+    "from": "SignatureScan",
+    "to": "特征码扫描"
+  },
+  {
+    "from": "PatternScan",
+    "to": "模式扫描"
+  },
+  {
+    "from": "MemoryDump",
+    "to": "内存转储"
+  },
+  {
+    "from": "GUObjectArray",
+    "to": "全局对象数组"
+  },
+  {
+    "from": "FNamePool",
+    "to": "名称池"
+  },
+  {
+    "from": "NamePool",
+    "to": "名称池"
+  },
+  {
+    "from": "UObject",
+    "to": "引擎对象"
+  },
+  {
+    "from": "ObjectArray",
+    "to": "对象数组"
+  },
+  {
+    "from": "ReflectionChain",
+    "to": "反射链"
+  },
+  {
+    "from": "FunctionLookup",
+    "to": "函数查找"
+  },
+  {
+    "from": "ObjectLookup",
+    "to": "对象查找"
+  },
+  {
+    "from": "TypeLayout",
+    "to": "类型布局"
+  },
+  {
+    "from": "StructLayout",
+    "to": "结构布局"
+  },
+  {
+    "from": "FunctionOffset",
+    "to": "函数偏移"
+  },
+  {
+    "from": "PropertyOffset",
+    "to": "属性偏移"
+  },
+  {
+    "from": "FunctionPointer",
+    "to": "函数指针"
+  },
+  {
+    "from": "VTable",
+    "to": "虚函数表"
+  },
+  {
+    "from": "ModuleBase",
+    "to": "模块基址"
+  },
+  {
+    "from": "EntryPoint",
+    "to": "程序入口点"
+  },
+  {
+    "from": "InternalDLL",
+    "to": "内部动态库"
+  },
+  {
+    "from": "ExternalDLL",
+    "to": "外部动态库"
+  },
+  {
+    "from": "CharacterLightingProbe",
+    "to": "角色灯光探针"
+  },
+  {
+    "from": "ProcessAttach",
+    "to": "进程附加"
+  },
+  {
+    "from": "ProcessLaunch",
+    "to": "进程启动"
+  },
+  {
+    "from": "ProcessOwnership",
+    "to": "进程所有权"
+  },
+  {
+    "from": "ProcessCleanup",
+    "to": "进程清理"
+  },
+  {
+    "from": "ErrorRecovery",
+    "to": "异常恢复"
+  },
+  {
+    "from": "ErrorLog",
+    "to": "错误日志"
+  },
+  {
+    "from": "CrashLog",
+    "to": "崩溃日志"
+  },
+  {
+    "from": "AutoClose",
+    "to": "自动关闭"
+  },
+  {
+    "from": "ExitOnSuccess",
+    "to": "成功后退出"
+  },
+  {
+    "from": "KeepOnFailure",
+    "to": "失败时保留"
+  },
+  {
+    "from": "StrongPass",
+    "to": "强证据通过"
+  },
+  {
+    "from": "WeakPass",
+    "to": "弱证据通过"
+  },
+  {
+    "from": "VerificationGate",
+    "to": "验证门禁"
+  },
+  {
+    "from": "PassGate",
+    "to": "通过门禁"
+  },
+  {
+    "from": "Predicate",
+    "to": "判定条件"
+  },
+  {
+    "from": "Record",
+    "to": "记录"
+  },
+  {
+    "from": "RuntimeValidation",
+    "to": "运行时验证"
+  },
+  {
+    "from": "GPUValidation",
+    "to": "显卡验证"
+  },
+  {
+    "from": "GPUBinding",
+    "to": "显卡资源绑定"
+  },
+  {
+    "from": "Binding",
+    "to": "绑定"
+  },
+  {
+    "from": "RecordManager",
+    "to": "记录管理器"
+  },
+  {
+    "from": "ManagerService",
+    "to": "管理服务"
+  },
+  {
+    "from": "GIBloomManager",
+    "to": "全局光照泛光管理器"
+  },
+  {
+    "from": "GIBloomRecord",
+    "to": "全局光照泛光记录"
+  },
+  {
+    "from": "GIBloomBinding",
+    "to": "全局光照泛光绑定"
+  },
+  {
+    "from": "FrameCapture",
+    "to": "帧采集"
+  },
+  {
+    "from": "CaptureResult",
+    "to": "采集结果"
+  },
+  {
+    "from": "CaptureSession",
+    "to": "采集会话"
+  },
+  {
+    "from": "SampleCount",
+    "to": "采样数量"
+  },
+  {
+    "from": "EvidenceLevel",
+    "to": "证据等级"
+  },
+  {
+    "from": "EvidenceChain",
+    "to": "证据链"
+  },
+  {
+    "from": "CrossValidation",
+    "to": "交叉验证"
+  },
+  {
+    "from": "BaselineComparison",
+    "to": "基线对比"
+  },
+  {
+    "from": "RegressionCheck",
+    "to": "回归检查"
+  },
+  {
+    "from": "RCCheck",
+    "to": "候选版检查"
+  },
+  {
+    "from": "Hotfix",
+    "to": "紧急修复"
+  },
+  {
+    "from": "ProbeReady",
+    "to": "探针就绪"
+  },
+  {
+    "from": "WorldReady",
+    "to": "大世界就绪"
+  },
+  {
+    "from": "WORLD_READY",
+    "to": "大世界就绪"
+  },
+  {
+    "from": "AutoWorld",
+    "to": "自动进入大世界"
+  },
+  {
+    "from": "QueueLab",
+    "to": "队列实验室"
+  },
+  {
+    "from": "TaskQueue",
+    "to": "任务队列"
+  },
+  {
+    "from": "AutoQueue",
+    "to": "自动队列"
+  },
+  {
+    "from": "AutoTest",
+    "to": "自动测试"
+  },
+  {
+    "from": "QueueManager",
+    "to": "队列管理器"
+  },
+  {
+    "from": "FIFO",
+    "to": "先进先出"
+  },
+  {
+    "from": "QueuePaused",
+    "to": "队列已暂停"
+  },
+  {
+    "from": "QueueRunning",
+    "to": "队列运行中"
+  },
+  {
+    "from": "QueueResume",
+    "to": "恢复队列"
+  },
+  {
+    "from": "ManualReview",
+    "to": "人工审阅"
+  },
+  {
+    "from": "ManualConfirm",
+    "to": "人工确认"
+  },
+  {
+    "from": "ResultGate",
+    "to": "结果验收门禁"
+  },
+  {
+    "from": "ResultBinding",
+    "to": "结果关联"
+  },
+  {
+    "from": "ResultValidation",
+    "to": "结果校验"
+  },
+  {
+    "from": "ResultMatching",
+    "to": "结果匹配"
+  },
+  {
+    "from": "InboxWatcher",
+    "to": "收件箱监控"
+  },
+  {
+    "from": "InboxWatcherService",
+    "to": "收件箱监控服务"
+  },
+  {
+    "from": "TestResultService",
+    "to": "测试结果服务"
+  },
+  {
+    "from": "TestingRoot",
+    "to": "测试根目录"
+  },
+  {
+    "from": "ResultRoot",
+    "to": "结果根目录"
+  },
+  {
+    "from": "DownloadInbox",
+    "to": "下载收件箱"
+  },
+  {
+    "from": "ImportQueue",
+    "to": "导入队列"
+  },
+  {
+    "from": "QueueStatus",
+    "to": "队列状态"
+  },
+  {
+    "from": "TaskStatus",
+    "to": "任务状态"
+  },
+  {
+    "from": "TaskPending",
+    "to": "任务待执行"
+  },
+  {
+    "from": "TaskFailed",
+    "to": "任务失败"
+  },
+  {
+    "from": "TaskCompleted",
+    "to": "任务完成"
+  },
+  {
+    "from": "WorldCapture",
+    "to": "大世界画面采集"
+  },
+  {
+    "from": "LoginCapture",
+    "to": "登录画面采集"
+  },
+  {
+    "from": "LoginAttempt",
+    "to": "尝试登录"
+  },
+  {
+    "from": "ScreenshotMatch",
+    "to": "截图匹配"
+  },
+  {
+    "from": "TemplateMatching",
+    "to": "模板匹配"
+  },
+  {
+    "from": "OpenCV",
+    "to": "视觉识别库"
+  },
+  {
+    "from": "WindowMessage",
+    "to": "窗口消息"
+  },
+  {
+    "from": "PostMessage",
+    "to": "投递窗口消息"
+  },
+  {
+    "from": "SendInput",
+    "to": "发送输入"
+  },
+  {
+    "from": "UAC",
+    "to": "管理员权限确认"
+  },
+  {
+    "from": "QueueAudit",
+    "to": "队列审计"
+  },
+  {
+    "from": "SQLite",
+    "to": "轻量数据库"
+  },
+  {
+    "from": "SQLiteBackup",
+    "to": "数据库备份"
+  },
+  {
+    "from": "DatabaseMigration",
+    "to": "数据库迁移"
+  },
+  {
+    "from": "DatabaseRecovery",
+    "to": "数据库恢复"
+  },
+  {
+    "from": "DataSnapshot",
+    "to": "数据快照"
+  },
+  {
+    "from": "DataIntegrity",
+    "to": "数据完整性"
+  },
+  {
+    "from": "PathRebase",
+    "to": "路径重定位"
+  },
+  {
+    "from": "AutoCleanup",
+    "to": "自动清理"
+  },
+  {
+    "from": "SafeCleanup",
+    "to": "安全清理"
+  },
+  {
+    "from": "CleanupPreview",
+    "to": "清理预览"
+  },
+  {
+    "from": "ProtectedFile",
+    "to": "受保护文件"
+  },
+  {
+    "from": "RetentionPolicy",
+    "to": "保留策略"
+  },
+  {
+    "from": "RetentionDays",
+    "to": "保留天数"
+  },
+  {
+    "from": "DiscardCleanup",
+    "to": "已废弃版本清理"
+  },
+  {
+    "from": "BuildMatrix",
+    "to": "构建矩阵"
+  },
+  {
+    "from": "SelfTest",
+    "to": "自测"
+  },
+  {
+    "from": "SmokeTest",
+    "to": "冒烟测试"
+  },
+  {
+    "from": "SanityCheck",
+    "to": "基本合理性检查"
+  },
+  {
+    "from": "DryRun",
+    "to": "模拟运行"
+  },
+  {
+    "from": "Readiness",
+    "to": "就绪检查"
+  },
+  {
+    "from": "StartEntry",
+    "to": "启动入口"
+  },
+  {
+    "from": "LaunchEntry",
+    "to": "启动入口"
+  },
+  {
+    "from": "StartupGate",
+    "to": "启动门禁"
+  },
+  {
+    "from": "ManagedBuild",
+    "to": "受管构建"
+  },
+  {
+    "from": "Canonical",
+    "to": "权威基准"
+  },
+  {
+    "from": "CanonicalMap",
+    "to": "权威映射"
+  },
+  {
+    "from": "ProjectBaseline",
+    "to": "项目基线"
+  },
+  {
+    "from": "IndexLibrary",
+    "to": "索引库"
+  },
+  {
+    "from": "IndexFix",
+    "to": "索引修订"
+  },
+  {
+    "from": "DiffProbe",
+    "to": "差分探针"
+  },
+  {
+    "from": "WorldStopProbe",
+    "to": "世界暂停探针"
+  },
+  {
+    "from": "NativeWeatherProbe",
+    "to": "常规天气探针"
+  },
+  {
+    "from": "PlotWeatherProbe",
+    "to": "剧情天气探针"
+  },
+  {
+    "from": "CharacterLightingTest",
+    "to": "角色打灯测试"
+  },
+  {
+    "from": "CameraPath",
+    "to": "相机轨迹"
+  },
+  {
+    "from": "CameraRail",
+    "to": "相机轨道"
+  },
+  {
+    "from": "CameraShake",
+    "to": "相机抖动"
+  },
+  {
+    "from": "CameraSmoothing",
+    "to": "相机平滑"
+  },
+  {
+    "from": "CameraInterpolation",
+    "to": "相机插值"
+  },
+  {
+    "from": "CameraBlend",
+    "to": "相机混合"
+  },
+  {
+    "from": "CameraCut",
+    "to": "镜头切换"
+  },
+  {
+    "from": "CameraSwitch",
+    "to": "相机切换"
+  },
+  {
+    "from": "CameraBookmark",
+    "to": "相机书签"
+  },
+  {
+    "from": "CameraPreset",
+    "to": "相机预设"
+  },
+  {
+    "from": "CameraRig",
+    "to": "相机系统"
+  },
+  {
+    "from": "CameraKeyframe",
+    "to": "相机关键帧"
+  },
+  {
+    "from": "CameraTarget",
+    "to": "相机目标"
+  },
+  {
+    "from": "CameraDolly",
+    "to": "相机推拉"
+  },
+  {
+    "from": "CameraCrane",
+    "to": "摇臂相机"
+  },
+  {
+    "from": "CameraSpline",
+    "to": "相机样条"
+  },
+  {
+    "from": "CameraFollow",
+    "to": "相机跟随"
+  },
+  {
+    "from": "CameraLock",
+    "to": "相机锁定"
+  },
+  {
+    "from": "CameraReset",
+    "to": "相机复位"
+  },
+  {
+    "from": "CameraStack",
+    "to": "相机堆栈"
+  },
+  {
+    "from": "CameraReplay",
+    "to": "相机回放"
+  },
+  {
+    "from": "DollyZoom",
+    "to": "滑动变焦"
+  },
+  {
+    "from": "OrbitCamera",
+    "to": "环绕相机"
+  },
+  {
+    "from": "DroneCamera",
+    "to": "无人机相机"
+  },
+  {
+    "from": "DroneMode",
+    "to": "无人机模式"
+  },
+  {
+    "from": "FreeLook",
+    "to": "自由观察"
+  },
+  {
+    "from": "FocalPlane",
+    "to": "焦平面"
+  },
+  {
+    "from": "FocalShift",
+    "to": "焦点偏移"
+  },
+  {
+    "from": "LensDistortion",
+    "to": "镜头畸变"
+  },
+  {
+    "from": "LensProfile",
+    "to": "镜头配置"
+  },
+  {
+    "from": "LensBreathing",
+    "to": "呼吸效应"
+  },
+  {
+    "from": "LensFlare",
+    "to": "镜头光晕"
+  },
+  {
+    "from": "LensVignette",
+    "to": "镜头暗角"
+  },
+  {
+    "from": "Aperture",
+    "to": "光圈"
+  },
+  {
+    "from": "ShutterSpeed",
+    "to": "快门速度"
+  },
+  {
+    "from": "ISOControl",
+    "to": "感光度控制"
+  },
+  {
+    "from": "ZoomSpeed",
+    "to": "变焦速度"
+  },
+  {
+    "from": "FocusSpeed",
+    "to": "对焦速度"
+  },
+  {
+    "from": "FocusStacking",
+    "to": "焦点堆栈"
+  },
+  {
+    "from": "FocusTransition",
+    "to": "焦点过渡"
+  },
+  {
+    "from": "RackFocus",
+    "to": "转移焦点"
+  },
+  {
+    "from": "FollowFocus",
+    "to": "跟焦"
+  },
+  {
+    "from": "AutofocusLock",
+    "to": "自动对焦锁定"
+  },
+  {
+    "from": "ManualFocus",
+    "to": "手动对焦"
+  },
+  {
+    "from": "DepthMap",
+    "to": "深度图"
+  },
+  {
+    "from": "DepthBuffer",
+    "to": "深度缓冲"
+  },
+  {
+    "from": "DepthMask",
+    "to": "深度遮罩"
+  },
+  {
+    "from": "DepthCapture",
+    "to": "深度采集"
+  },
+  {
+    "from": "FilmGrain",
+    "to": "胶片颗粒"
+  },
+  {
+    "from": "ChromaticAberration",
+    "to": "色差"
+  },
+  {
+    "from": "Vignette",
+    "to": "暗角"
+  },
+  {
+    "from": "Letterbox",
+    "to": "宽银幕黑边"
+  },
+  {
+    "from": "SafeFrame",
+    "to": "安全画幅"
+  },
+  {
+    "from": "CompositionGuide",
+    "to": "构图辅助线"
+  },
+  {
+    "from": "GridOverlay",
+    "to": "构图网格"
+  },
+  {
+    "from": "RuleOfThirds",
+    "to": "三分构图"
+  },
+  {
+    "from": "GoldenRatio",
+    "to": "黄金分割"
+  },
+  {
+    "from": "ImageStabilization",
+    "to": "画面稳定"
+  },
+  {
+    "from": "MotionTracking",
+    "to": "运动跟踪"
+  },
+  {
+    "from": "SubjectTracking",
+    "to": "主体跟踪"
+  },
+  {
+    "from": "FaceTracking",
+    "to": "人脸跟踪"
+  },
+  {
+    "from": "EyeContact",
+    "to": "眼神接触"
+  },
+  {
+    "from": "HeadPose",
+    "to": "头部姿态"
+  },
+  {
+    "from": "PoseTracking",
+    "to": "姿态跟踪"
+  },
+  {
+    "from": "AnimationFreeze",
+    "to": "动画冻结"
+  },
+  {
+    "from": "AnimationSpeed",
+    "to": "动画速度"
+  },
+  {
+    "from": "CharacterPose",
+    "to": "角色姿势"
+  },
+  {
+    "from": "CharacterExpression",
+    "to": "角色表情"
+  },
+  {
+    "from": "ExpressionControl",
+    "to": "表情控制"
+  },
+  {
+    "from": "ExpressionPreset",
+    "to": "表情预设"
+  },
+  {
+    "from": "PosePreset",
+    "to": "姿势预设"
+  },
+  {
+    "from": "EmoteControl",
+    "to": "动作表情控制"
+  },
+  {
+    "from": "ModelVisibility",
+    "to": "模型可见性"
+  },
+  {
+    "from": "CharacterVisibility",
+    "to": "角色可见性"
+  },
+  {
+    "from": "NPCVisibility",
+    "to": "非玩家角色可见性"
+  },
+  {
+    "from": "CharacterOverride",
+    "to": "角色参数覆盖"
+  },
+  {
+    "from": "SkinMaterial",
+    "to": "皮肤材质"
+  },
+  {
+    "from": "HairPhysics",
+    "to": "头发物理"
+  },
+  {
+    "from": "ClothPhysics",
+    "to": "布料物理"
+  },
+  {
+    "from": "WindControl",
+    "to": "风力控制"
+  },
+  {
+    "from": "WindDirection",
+    "to": "风向"
+  },
+  {
+    "from": "WindStrength",
+    "to": "风力强度"
+  },
+  {
+    "from": "WaterControl",
+    "to": "水面控制"
+  },
+  {
+    "from": "WaterReflection",
+    "to": "水面反射"
+  },
+  {
+    "from": "Wetness",
+    "to": "湿润程度"
+  },
+  {
+    "from": "RaindropEffect",
+    "to": "雨滴效果"
+  },
+  {
+    "from": "Snowfall",
+    "to": "降雪"
+  },
+  {
+    "from": "Lightning",
+    "to": "闪电"
+  },
+  {
+    "from": "StormControl",
+    "to": "风暴控制"
+  },
+  {
+    "from": "CloudDensity",
+    "to": "云层密度"
+  },
+  {
+    "from": "CloudCoverage",
+    "to": "云量"
+  },
+  {
+    "from": "CloudShadow",
+    "to": "云影"
+  },
+  {
+    "from": "SkyLight",
+    "to": "天光"
+  },
+  {
+    "from": "SunLight",
+    "to": "日光"
+  },
+  {
+    "from": "MoonLight",
+    "to": "月光"
+  },
+  {
+    "from": "SunPosition",
+    "to": "太阳位置"
+  },
+  {
+    "from": "MoonPosition",
+    "to": "月亮位置"
+  },
+  {
+    "from": "Sunset",
+    "to": "日落"
+  },
+  {
+    "from": "Sunrise",
+    "to": "日出"
+  },
+  {
+    "from": "DayNightCycle",
+    "to": "昼夜循环"
+  },
+  {
+    "from": "TimeFreezeControl",
+    "to": "时间冻结控制"
+  },
+  {
+    "from": "EnvironmentPreset",
+    "to": "环境预设"
+  },
+  {
+    "from": "EnvironmentCapture",
+    "to": "环境采集"
+  },
+  {
+    "from": "EnvironmentOverride",
+    "to": "环境覆盖"
+  },
+  {
+    "from": "EnvironmentProfile",
+    "to": "环境配置"
+  },
+  {
+    "from": "AtmosphereControl",
+    "to": "大气控制"
+  },
+  {
+    "from": "SkyAtmosphere",
+    "to": "天空大气"
+  },
+  {
+    "from": "VolumetricCloud",
+    "to": "体积云"
+  },
+  {
+    "from": "VolumetricFog",
+    "to": "体积雾"
+  },
+  {
+    "from": "HeightFog",
+    "to": "高度雾"
+  },
+  {
+    "from": "FogDensity",
+    "to": "雾浓度"
+  },
+  {
+    "from": "FogColor",
+    "to": "雾颜色"
+  },
+  {
+    "from": "GodRay",
+    "to": "丁达尔光束"
+  },
+  {
+    "from": "GodRays",
+    "to": "丁达尔光束"
+  },
+  {
+    "from": "SunShaft",
+    "to": "太阳光束"
+  },
+  {
+    "from": "SunShafts",
+    "to": "太阳光束"
+  },
+  {
+    "from": "GlobalIllumination",
+    "to": "全局光照"
+  },
+  {
+    "from": "IndirectLighting",
+    "to": "间接光照"
+  },
+  {
+    "from": "IndirectLight",
+    "to": "间接光"
+  },
+  {
+    "from": "LightProbe",
+    "to": "光照探针"
+  },
+  {
+    "from": "LightVolume",
+    "to": "光照体积"
+  },
+  {
+    "from": "LightFalloff",
+    "to": "光照衰减"
+  },
+  {
+    "from": "LightTemperature",
+    "to": "色温"
+  },
+  {
+    "from": "ColorTemperature",
+    "to": "色温"
+  },
+  {
+    "from": "WhiteBalance",
+    "to": "白平衡"
+  },
+  {
+    "from": "Exposure",
+    "to": "曝光"
+  },
+  {
+    "from": "AutoExposure",
+    "to": "自动曝光"
+  },
+  {
+    "from": "ExposureCompensation",
+    "to": "曝光补偿"
+  },
+  {
+    "from": "ToneMapping",
+    "to": "色调映射"
+  },
+  {
+    "from": "ColorGrading",
+    "to": "色彩分级"
+  },
+  {
+    "from": "ColorCorrection",
+    "to": "颜色校正"
+  },
+  {
+    "from": "Contrast",
+    "to": "对比度"
+  },
+  {
+    "from": "Saturation",
+    "to": "饱和度"
+  },
+  {
+    "from": "Gamma",
+    "to": "伽马"
+  },
+  {
+    "from": "LUT",
+    "to": "颜色查找表"
+  },
+  {
+    "from": "BloomThreshold",
+    "to": "泛光阈值"
+  },
+  {
+    "from": "BloomIntensity",
+    "to": "泛光强度"
+  },
+  {
+    "from": "BloomRadius",
+    "to": "泛光半径"
+  },
+  {
+    "from": "BloomSettings",
+    "to": "泛光设置"
+  },
+  {
+    "from": "ReflectionCapture",
+    "to": "反射采集"
+  },
+  {
+    "from": "ScreenSpaceReflection",
+    "to": "屏幕空间反射"
+  },
+  {
+    "from": "RayTracing",
+    "to": "光线追踪"
+  },
+  {
+    "from": "RayTracedReflection",
+    "to": "光线追踪反射"
+  },
+  {
+    "from": "AmbientOcclusion",
+    "to": "环境光遮蔽"
+  },
+  {
+    "from": "SSAO",
+    "to": "屏幕空间环境光遮蔽"
+  },
+  {
+    "from": "SSGI",
+    "to": "屏幕空间全局光照"
+  },
+  {
+    "from": "SSR",
+    "to": "屏幕空间反射"
+  },
+  {
+    "from": "TAA",
+    "to": "时间抗锯齿"
+  },
+  {
+    "from": "TSR",
+    "to": "时间超分辨率"
+  },
+  {
+    "from": "DLSS",
+    "to": "深度学习超采样"
+  },
+  {
+    "from": "FSR",
+    "to": "超分辨率重建"
+  },
+  {
+    "from": "RenderPass",
+    "to": "渲染通道"
+  },
+  {
+    "from": "RenderTarget",
+    "to": "渲染目标"
+  },
+  {
+    "from": "RenderGraph",
+    "to": "渲染图"
+  },
+  {
+    "from": "FrameGraph",
+    "to": "帧图"
+  },
+  {
+    "from": "RenderPipeline",
+    "to": "渲染管线"
+  },
+  {
+    "from": "PostProcessVolume",
+    "to": "后处理体积"
+  },
+  {
+    "from": "PostProcessMaterial",
+    "to": "后处理材质"
+  },
+  {
+    "from": "MaterialParameter",
+    "to": "材质参数"
+  },
+  {
+    "from": "MaterialInstance",
+    "to": "材质实例"
+  },
+  {
+    "from": "ShaderParameter",
+    "to": "着色器参数"
+  },
+  {
+    "from": "ShaderPermutation",
+    "to": "着色器变体"
+  },
+  {
+    "from": "ShaderCompilation",
+    "to": "着色器编译"
+  },
+  {
+    "from": "GPUResource",
+    "to": "显卡资源"
+  },
+  {
+    "from": "GPUBuffer",
+    "to": "显卡缓冲"
+  },
+  {
+    "from": "GPUTexture",
+    "to": "显卡纹理"
+  },
+  {
+    "from": "TextureStreaming",
+    "to": "纹理流送"
+  },
+  {
+    "from": "ResourceBinding",
+    "to": "资源绑定"
+  },
+  {
+    "from": "RuntimeBinding",
+    "to": "运行时绑定"
+  },
+  {
+    "from": "PassPredicate",
+    "to": "通道判定条件"
+  },
+  {
+    "from": "PipelineState",
+    "to": "管线状态"
+  },
+  {
+    "from": "DrawCall",
+    "to": "绘制调用"
+  },
+  {
+    "from": "CommandBuffer",
+    "to": "命令缓冲"
+  },
+  {
+    "from": "FrameTiming",
+    "to": "帧耗时"
+  },
+  {
+    "from": "FramePacing",
+    "to": "帧节奏"
+  },
+  {
+    "from": "FrameRate",
+    "to": "帧率"
+  },
+  {
+    "from": "FrameRateLimit",
+    "to": "帧率限制"
+  },
+  {
+    "from": "PerformanceMonitor",
+    "to": "性能监控"
+  },
+  {
+    "from": "PerformanceProfile",
+    "to": "性能配置"
+  },
+  {
+    "from": "MemoryUsage",
+    "to": "内存占用"
+  },
+  {
+    "from": "MemoryLeak",
+    "to": "内存泄漏"
+  },
+  {
+    "from": "CrashRecovery",
+    "to": "崩溃恢复"
+  },
+  {
+    "from": "CrashReporter",
+    "to": "崩溃报告器"
+  },
+  {
+    "from": "Heartbeat",
+    "to": "心跳检测"
+  },
+  {
+    "from": "HealthCheck",
+    "to": "健康检查"
+  },
+  {
+    "from": "RetryPolicy",
+    "to": "重试策略"
+  },
+  {
+    "from": "TimeoutPolicy",
+    "to": "超时策略"
+  },
+  {
+    "from": "Backoff",
+    "to": "退避策略"
+  },
+  {
+    "from": "FailSafe",
+    "to": "故障安全"
+  },
+  {
+    "from": "SafeMode",
+    "to": "安全模式"
+  },
+  {
+    "from": "DryRunMode",
+    "to": "模拟运行模式"
+  },
+  {
+    "from": "RestorePoint",
+    "to": "恢复点"
+  },
+  {
+    "from": "Rollback",
+    "to": "回滚"
+  },
+  {
+    "from": "RollbackPlan",
+    "to": "回滚方案"
+  },
+  {
+    "from": "VersionPin",
+    "to": "版本固定"
+  },
+  {
+    "from": "VersionLock",
+    "to": "版本锁定"
+  },
+  {
+    "from": "VersionMigration",
+    "to": "版本迁移"
+  },
+  {
+    "from": "CompatibilityLayer",
+    "to": "兼容层"
+  },
+  {
+    "from": "MigrationReport",
+    "to": "迁移报告"
+  },
+  {
+    "from": "ReleaseGate",
+    "to": "发布门禁"
+  },
+  {
+    "from": "ReleaseBuild",
+    "to": "发布构建"
+  },
+  {
+    "from": "ReleaseNotes",
+    "to": "发布说明"
+  },
+  {
+    "from": "ChangeLog",
+    "to": "变更日志"
+  },
+  {
+    "from": "BuildPipeline",
+    "to": "构建流水线"
+  },
+  {
+    "from": "BuildVerification",
+    "to": "构建验证"
+  },
+  {
+    "from": "SourceAudit",
+    "to": "源码审计"
+  },
+  {
+    "from": "SignatureDatabase",
+    "to": "特征码数据库"
+  },
+  {
+    "from": "OffsetDatabase",
+    "to": "偏移数据库"
+  },
+  {
+    "from": "PatternDatabase",
+    "to": "模式数据库"
+  },
+  {
+    "from": "SymbolResolver",
+    "to": "符号解析器"
+  },
+  {
+    "from": "ObjectResolver",
+    "to": "对象解析器"
+  },
+  {
+    "from": "PropertyResolver",
+    "to": "属性解析器"
+  },
+  {
+    "from": "FunctionResolver",
+    "to": "函数解析器"
+  },
+  {
+    "from": "SDKGenerator",
+    "to": "SDK生成器"
+  },
+  {
+    "from": "SDKExport",
+    "to": "SDK导出"
+  },
+  {
+    "from": "SDKDiff",
+    "to": "SDK差分"
+  },
+  {
+    "from": "ReflectionDump",
+    "to": "反射转储"
+  },
+  {
+    "from": "ObjectDump",
+    "to": "对象转储"
+  },
+  {
+    "from": "ActorDump",
+    "to": "Actor对象转储"
+  },
+  {
+    "from": "ComponentDump",
+    "to": "组件转储"
+  },
+  {
+    "from": "StaticAnalysis",
+    "to": "静态分析"
+  },
+  {
+    "from": "DynamicAnalysis",
+    "to": "动态分析"
+  },
+  {
+    "from": "RuntimeTrace",
+    "to": "运行时追踪"
+  },
+  {
+    "from": "TraceRecorder",
+    "to": "追踪记录器"
+  },
+  {
+    "from": "TraceReplay",
+    "to": "追踪回放"
+  },
+  {
+    "from": "ProbeScheduler",
+    "to": "探针调度器"
+  },
+  {
+    "from": "TaskScheduler",
+    "to": "任务调度器"
+  },
+  {
+    "from": "QueueScheduler",
+    "to": "队列调度器"
+  },
+  {
+    "from": "TaskRunner",
+    "to": "任务执行器"
+  },
+  {
+    "from": "AutoRunner",
+    "to": "自动执行器"
+  },
+  {
+    "from": "AutoImporter",
+    "to": "自动导入器"
+  },
+  {
+    "from": "ImportWatcher",
+    "to": "导入监控器"
+  },
+  {
+    "from": "ImportEvent",
+    "to": "导入事件"
+  },
+  {
+    "from": "QueueRecovery",
+    "to": "队列恢复"
+  },
+  {
+    "from": "QueueSnapshot",
+    "to": "队列快照"
+  },
+  {
+    "from": "QueuePersistence",
+    "to": "队列持久化"
+  },
+  {
+    "from": "QueueHistory",
+    "to": "队列历史"
+  },
+  {
+    "from": "QueueDetail",
+    "to": "队列详情"
+  },
+  {
+    "from": "TaskRetry",
+    "to": "任务重试"
+  },
+  {
+    "from": "TaskTimeout",
+    "to": "任务超时"
+  },
+  {
+    "from": "TaskCancelled",
+    "to": "任务已取消"
+  },
+  {
+    "from": "TaskSkipped",
+    "to": "任务已跳过"
+  },
+  {
+    "from": "TaskDeferred",
+    "to": "任务已暂缓"
+  },
+  {
+    "from": "TaskResume",
+    "to": "恢复任务"
+  },
+  {
+    "from": "ManualOverride",
+    "to": "人工覆盖"
+  },
+  {
+    "from": "ManualApproval",
+    "to": "人工批准"
+  },
+  {
+    "from": "ResultArchive",
+    "to": "结果归档"
+  },
+  {
+    "from": "ResultEvidence",
+    "to": "结果证据"
+  },
+  {
+    "from": "ResultReview",
+    "to": "结果审阅"
+  },
+  {
+    "from": "ResultCollector",
+    "to": "结果收集器"
+  },
+  {
+    "from": "ResultWatcher",
+    "to": "结果监控器"
+  },
+  {
+    "from": "ResultTimeout",
+    "to": "结果超时"
+  },
+  {
+    "from": "ResultIntegrity",
+    "to": "结果完整性"
+  },
+  {
+    "from": "ResultSignature",
+    "to": "结果特征"
+  },
+  {
+    "from": "ResultConflict",
+    "to": "结果冲突"
+  },
+  {
+    "from": "ArtifactCleanup",
+    "to": "产物清理"
+  },
+  {
+    "from": "ArtifactRetention",
+    "to": "产物保留"
+  },
+  {
+    "from": "ArtifactFingerprint",
+    "to": "产物指纹"
+  },
+  {
+    "from": "ArchivePolicy",
+    "to": "归档策略"
+  },
+  {
+    "from": "ArchivePreview",
+    "to": "归档预览"
+  },
+  {
+    "from": "StorageCleanup",
+    "to": "存储清理"
+  },
+  {
+    "from": "StorageUsage",
+    "to": "存储占用"
+  },
+  {
+    "from": "DiskUsage",
+    "to": "磁盘占用"
+  },
+  {
+    "from": "StorageQuota",
+    "to": "存储配额"
+  },
+  {
+    "from": "FileRetention",
+    "to": "文件保留"
+  },
+  {
+    "from": "FileProtection",
+    "to": "文件保护"
+  },
+  {
+    "from": "StarredFile",
+    "to": "标星文件"
+  },
+  {
+    "from": "AnnotatedFile",
+    "to": "已备注文件"
+  },
+  {
+    "from": "SourceRetention",
+    "to": "源码保留"
+  },
+  {
+    "from": "LogRetention",
+    "to": "日志保留"
+  },
+  {
+    "from": "MetadataArchive",
+    "to": "元数据归档"
+  },
+  {
+    "from": "HistoryRecord",
+    "to": "历史记录"
+  },
+  {
+    "from": "SQLiteIntegrity",
+    "to": "数据库完整性"
+  },
+  {
+    "from": "WALCheckpoint",
+    "to": "预写日志检查点"
+  },
+  {
+    "from": "BackupRotation",
+    "to": "备份轮换"
+  },
+  {
+    "from": "BackupRestore",
+    "to": "备份恢复"
+  },
+  {
+    "from": "DataMigration",
+    "to": "数据迁移"
+  },
+  {
+    "from": "DataRebuild",
+    "to": "数据重建"
+  },
+  {
+    "from": "SafeDelete",
+    "to": "安全删除"
+  },
+  {
+    "from": "RecycleBin",
+    "to": "回收站"
+  },
+  {
+    "from": "RuntimeResolver",
+    "to": "运行时解析器"
+  },
+  {
+    "from": "SemanticRuntimeGate",
+    "to": "语义运行时门禁"
+  },
+  {
+    "from": "RuntimeGate",
+    "to": "运行时门禁"
+  },
+  {
+    "from": "DynamicPrimary",
+    "to": "动态主路径"
+  },
+  {
+    "from": "DynamicPrimaryRoot",
+    "to": "动态主根节点"
+  },
+  {
+    "from": "FixedRVA",
+    "to": "固定RVA地址"
+  },
+  {
+    "from": "FixedRVAFallback",
+    "to": "固定RVA回退"
+  },
+  {
+    "from": "ExactPEGate",
+    "to": "精确PE门禁"
+  },
+  {
+    "from": "ExactPE",
+    "to": "精确PE匹配"
+  },
+  {
+    "from": "FailClosed",
+    "to": "失败闭锁"
+  },
+  {
+    "from": "FailClosedGate",
+    "to": "失败闭锁门禁"
+  },
+  {
+    "from": "GEngine",
+    "to": "游戏引擎全局指针"
+  },
+  {
+    "from": "GWorld",
+    "to": "世界全局指针"
+  },
+  {
+    "from": "RuntimeRoot",
+    "to": "运行时根节点"
+  },
+  {
+    "from": "RuntimeRoots",
+    "to": "运行时根节点组"
+  },
+  {
+    "from": "RootResolver",
+    "to": "根节点解析器"
+  },
+  {
+    "from": "RootBinding",
+    "to": "根节点绑定"
+  },
+  {
+    "from": "RootValidation",
+    "to": "根节点验证"
+  },
+  {
+    "from": "PrimaryRoot",
+    "to": "主根节点"
+  },
+  {
+    "from": "SemanticResolver",
+    "to": "语义解析器"
+  },
+  {
+    "from": "ContextBridge",
+    "to": "上下文桥接"
+  },
+  {
+    "from": "InitialOwner",
+    "to": "初始所有者"
+  },
+  {
+    "from": "StartupBind",
+    "to": "启动绑定"
+  },
+  {
+    "from": "StartupBinding",
+    "to": "启动绑定"
+  },
+  {
+    "from": "StartupOwner",
+    "to": "启动所有者"
+  },
+  {
+    "from": "StartupGateRoots",
+    "to": "启动门禁根节点"
+  },
+  {
+    "from": "OwnerLifecycle",
+    "to": "所有者生命周期"
+  },
+  {
+    "from": "OwnerProbe",
+    "to": "所有者探针"
+  },
+  {
+    "from": "WorldOwner",
+    "to": "世界所有者"
+  },
+  {
+    "from": "WorldOwnerBind",
+    "to": "世界所有者绑定"
+  },
+  {
+    "from": "WorldBind",
+    "to": "世界绑定"
+  },
+  {
+    "from": "WorldBinding",
+    "to": "世界绑定"
+  },
+  {
+    "from": "WorldRecovery",
+    "to": "世界恢复"
+  },
+  {
+    "from": "WorldRebind",
+    "to": "世界重新绑定"
+  },
+  {
+    "from": "WorldLifecycle",
+    "to": "世界生命周期"
+  },
+  {
+    "from": "WorldTransition",
+    "to": "世界切换"
+  },
+  {
+    "from": "WorldSwitch",
+    "to": "世界切换"
+  },
+  {
+    "from": "WorldCleanup",
+    "to": "世界清理"
+  },
+  {
+    "from": "CameraShutdown",
+    "to": "相机关闭"
+  },
+  {
+    "from": "CameraShutdownNames",
+    "to": "相机关闭名称"
+  },
+  {
+    "from": "CameraReuse",
+    "to": "相机复用"
+  },
+  {
+    "from": "CameraLayers",
+    "to": "相机层级"
+  },
+  {
+    "from": "CameraLayer",
+    "to": "相机层"
+  },
+  {
+    "from": "CameraWorldLifecycle",
+    "to": "相机世界生命周期"
+  },
+  {
+    "from": "EKeysIdentity",
+    "to": "按键枚举身份识别"
+  },
+  {
+    "from": "EKeys",
+    "to": "按键枚举"
+  },
+  {
+    "from": "KeyIdentity",
+    "to": "按键身份识别"
+  },
+  {
+    "from": "ProcessIdentity",
+    "to": "进程身份识别"
+  },
+  {
+    "from": "PEFingerprint",
+    "to": "PE指纹"
+  },
+  {
+    "from": "PEImage",
+    "to": "PE映像"
+  },
+  {
+    "from": "PEValidation",
+    "to": "PE验证"
+  },
+  {
+    "from": "AddressFallback",
+    "to": "地址回退"
+  },
+  {
+    "from": "Rebind",
+    "to": "重新绑定"
+  },
+  {
+    "from": "Lifecycle",
+    "to": "生命周期"
+  },
+  {
+    "from": "SessionLifecycle",
+    "to": "会话生命周期"
+  },
+  {
+    "from": "StartupLifecycle",
+    "to": "启动生命周期"
+  },
+  {
+    "from": "ShutdownLifecycle",
+    "to": "关闭生命周期"
+  },
+  {
+    "from": "ManualLaunch",
+    "to": "手动启动"
+  },
+  {
+    "from": "StartupRecovery",
+    "to": "启动恢复"
+  },
+  {
+    "from": "NativeWeatherRecovery",
+    "to": "常规天气恢复"
+  },
+  {
+    "from": "WeatherRecovery",
+    "to": "天气恢复"
+  },
+  {
+    "from": "WeatherRebind",
+    "to": "天气重新绑定"
+  },
+  {
+    "from": "SidecarCleanup",
+    "to": "辅助文件清理"
+  },
+  {
+    "from": "SQLiteSidecar",
+    "to": "SQLite辅助文件"
+  },
+  {
+    "from": "WALSidecar",
+    "to": "WAL辅助文件"
+  },
+  {
+    "from": "SHMSidecar",
+    "to": "SHM辅助文件"
+  },
+  {
+    "from": "JournalSidecar",
+    "to": "Journal辅助文件"
+  },
+  {
+    "from": "LiveOwner",
+    "to": "实时所有者"
+  },
+  {
+    "from": "WorldContext",
+    "to": "世界上下文"
+  },
+  {
+    "from": "WorldEngine",
+    "to": "世界引擎"
+  },
+  {
+    "from": "InitialOwnerAcquisition",
+    "to": "初始所有者获取"
+  },
+  {
+    "from": "PostBindHealth",
+    "to": "绑定后健康检查"
+  },
+  {
+    "from": "OwnerBind",
+    "to": "所有者绑定"
+  },
+  {
+    "from": "OwnerRequest",
+    "to": "所有者请求"
+  },
+  {
+    "from": "OwnerHealth",
+    "to": "所有者健康检查"
+  },
+  {
+    "from": "OwnerIdentity",
+    "to": "所有者身份"
+  },
+  {
+    "from": "ShadowMode",
+    "to": "影子模式"
+  },
+  {
+    "from": "RuntimeResolverPrimary",
+    "to": "主运行时解析器"
+  },
+  {
+    "from": "SemanticDiscovery",
+    "to": "语义发现"
+  },
+  {
+    "from": "ExactBuildIdentityGate",
+    "to": "精确构建身份门禁"
+  },
+  {
+    "from": "SemanticMatch",
+    "to": "语义匹配"
+  },
+  {
+    "from": "StructureValidation",
+    "to": "结构验证"
+  },
+  {
+    "from": "ObjectValidation",
+    "to": "对象验证"
+  },
+  {
+    "from": "RuntimeSanityCheck",
+    "to": "运行时合理性检查"
+  },
+  {
+    "from": "DynamicRoute",
+    "to": "动态路径"
+  },
+  {
+    "from": "ObjectTraversal",
+    "to": "对象遍历"
+  },
+  {
+    "from": "ValidationFailure",
+    "to": "验证失败"
+  },
+  {
+    "from": "ReadOnlyProbe",
+    "to": "只读探针"
+  },
+  {
+    "from": "ReadOnlySemanticDiscovery",
+    "to": "只读语义发现"
+  },
+  {
+    "from": "IdentityPath",
+    "to": "身份路径"
+  },
+  {
+    "from": "ExactBuild",
+    "to": "精确构建"
+  },
+  {
+    "from": "RuntimeIdentity",
+    "to": "运行时身份"
+  },
+  {
+    "from": "WorldChange",
+    "to": "世界切换"
+  },
+  {
+    "from": "WorldScopedRoute",
+    "to": "世界作用域路径"
+  },
+  {
+    "from": "WorldOwnedDiscovery",
+    "to": "世界所属发现状态"
+  },
+  {
+    "from": "RecoveryTimeout",
+    "to": "恢复超时"
+  },
+  {
+    "from": "RebindFailure",
+    "to": "重新绑定失败"
+  },
+  {
+    "from": "NaturalSoft",
+    "to": "自然柔光"
+  },
+  {
+    "from": "WarmCoolCinematic",
+    "to": "冷暖电影感"
+  },
+  {
+    "from": "GlobalShadow",
+    "to": "全局阴影"
+  },
+  {
+    "from": "SSS",
+    "to": "次表面散射"
+  },
+  {
+    "from": "RimAmount",
+    "to": "轮廓光强度"
+  },
+  {
+    "from": "HDRMultiplier",
+    "to": "HDR倍率"
+  },
+  {
+    "from": "CharacterDirectionMixIntensity",
+    "to": "角色方向混合强度"
+  },
+  {
+    "from": "MixCharacterLightingIntensity",
+    "to": "角色灯光混合强度"
+  },
+  {
+    "from": "Prewarm",
+    "to": "预热"
+  },
+  {
+    "from": "RoutePrewarm",
+    "to": "路径预热"
+  },
+  {
+    "from": "PrewarmMetrics",
+    "to": "预热指标"
+  },
+  {
+    "from": "RouteDiscovery",
+    "to": "路径发现"
+  },
+  {
+    "from": "BoundedIncrementalScan",
+    "to": "有界增量扫描"
+  },
+  {
+    "from": "IncrementalScan",
+    "to": "增量扫描"
+  },
+  {
+    "from": "TailOnlyScan",
+    "to": "仅尾部扫描"
+  },
+  {
+    "from": "MonolithicScan",
+    "to": "整段全量扫描"
+  },
+  {
+    "from": "LiveGlobalGIInstance",
+    "to": "实时全局光照实例"
+  },
+  {
+    "from": "GlobalGIInstance",
+    "to": "全局光照实例"
+  },
+  {
+    "from": "ScriptStruct",
+    "to": "脚本结构体"
+  },
+  {
+    "from": "GlobalGIActor",
+    "to": "全局光照Actor"
+  },
+  {
+    "from": "OwnerQuietGate",
+    "to": "所有者静默门禁"
+  },
+  {
+    "from": "WorldToken",
+    "to": "世界令牌"
+  },
+  {
+    "from": "WorldOwnedState",
+    "to": "世界所属状态"
+  },
+  {
+    "from": "ExactRestore",
+    "to": "精确恢复"
+  },
+  {
+    "from": "Isolation",
+    "to": "隔离"
+  },
+  {
+    "from": "WritableSanity",
+    "to": "可写性合理性检查"
+  },
+  {
+    "from": "SanityBind",
+    "to": "合理性绑定"
+  },
+  {
+    "from": "EarlyBootstrap",
+    "to": "提前引导"
+  },
+  {
+    "from": "ProtectionRuntimeRestore",
+    "to": "保护层运行时恢复"
+  },
+  {
+    "from": "RuntimeLocator",
+    "to": "运行时定位器"
+  },
+  {
+    "from": "CameraActor",
+    "to": "相机Actor"
+  },
+  {
+    "from": "RenderOwner",
+    "to": "渲染所有者"
+  },
+  {
+    "from": "BoundedDeferredExecution",
+    "to": "有界延迟执行"
+  },
+  {
+    "from": "PlayerController",
+    "to": "玩家控制器"
+  },
+  {
+    "from": "PlayerCharacter",
+    "to": "玩家角色"
+  },
+  {
+    "from": "Pawn",
+    "to": "Pawn角色"
+  },
+  {
+    "from": "FullCompat",
+    "to": "完整兼容"
+  },
+  {
+    "from": "WorldFallback",
+    "to": "世界回退"
+  },
+  {
+    "from": "CoreValidated",
+    "to": "核心已验证"
+  },
+  {
+    "from": "OwnerBridge",
+    "to": "所有者桥接"
+  },
+  {
+    "from": "RecordStride",
+    "to": "记录步长"
+  },
+  {
+    "from": "FFTBloomSetting",
+    "to": "FFT泛光设置"
+  },
+  {
+    "from": "BloomRenderer",
+    "to": "泛光渲染器"
+  },
+  {
+    "from": "NodeHandle",
+    "to": "节点句柄"
+  },
+  {
+    "from": "SchemaQuery",
+    "to": "架构查询"
+  },
+  {
+    "from": "Map16",
+    "to": "16字节映射"
+  },
+  {
+    "from": "Aux16",
+    "to": "16字节辅助块"
+  },
+  {
+    "from": "CPUCopyDescriptor",
+    "to": "CPU拷贝描述符"
+  },
+  {
+    "from": "Descriptor",
+    "to": "描述符"
+  },
+  {
+    "from": "Orientation",
+    "to": "方向"
+  },
+  {
+    "from": "StaticCallback",
+    "to": "静态回调"
+  },
+  {
+    "from": "CurrentRuntime",
+    "to": "当前运行时"
+  },
+  {
+    "from": "SystemFollow",
+    "to": "跟随系统"
+  },
+  {
+    "from": "FollowGame",
+    "to": "跟随游戏"
+  },
+  {
+    "from": "WeatherManager",
+    "to": "天气管理器"
+  },
+  {
+    "from": "ResourceHandle",
+    "to": "资源句柄"
+  },
+  {
+    "from": "WorldRebuild",
+    "to": "世界重建"
+  },
+  {
+    "from": "AreaModel",
+    "to": "区域模型"
+  },
+  {
+    "from": "LoadedLevels",
+    "to": "已加载关卡"
+  },
+  {
+    "from": "CodeRefs",
+    "to": "代码引用"
+  },
+  {
+    "from": "StaticScan",
+    "to": "静态扫描"
+  },
+  {
+    "from": "RuntimeProof",
+    "to": "运行时证据"
+  },
+  {
+    "from": "OwnerCache",
+    "to": "所有者缓存"
+  },
+  {
+    "from": "WorldAlias",
+    "to": "世界别名"
+  },
+  {
+    "from": "CodeAnchor",
+    "to": "代码锚点"
+  },
+  {
+    "from": "StructuralFallback",
+    "to": "结构回退"
+  },
+  {
+    "from": "AnamorphicGodRay",
+    "to": "变形宽光束"
+  },
+  {
+    "from": "ResidualLongFocalDiff",
+    "to": "残留长焦差异"
+  },
+  {
+    "from": "LongFocalDiff",
+    "to": "长焦差异"
+  },
+  {
+    "from": "ResidualScatter",
+    "to": "残留散射"
+  },
+  {
+    "from": "PlotWeatherGodRay",
+    "to": "剧情天气光束"
+  },
+  {
+    "from": "ScreenSpace",
+    "to": "屏幕空间"
+  },
+  {
+    "from": "ShaderType",
+    "to": "着色器类型"
+  },
+  {
+    "from": "ShaderTypeStaticRegistration",
+    "to": "着色器类型静态注册"
+  },
+  {
+    "from": "VolumetricLightScattering",
+    "to": "体积光散射"
+  },
+  {
+    "from": "SourcePointer",
+    "to": "源指针"
+  },
+  {
+    "from": "SharedOwner",
+    "to": "共享所有者"
+  },
+  {
+    "from": "OwnerChain",
+    "to": "所有者链"
+  },
+  {
+    "from": "FixedCamera",
+    "to": "固定机位"
+  },
+  {
+    "from": "CompositeRender",
+    "to": "合成渲染"
+  },
+  {
+    "from": "TotalFOV",
+    "to": "总视场角"
+  },
+  {
+    "from": "LensTargetFOV",
+    "to": "镜头目标视场角"
+  },
+  {
+    "from": "LongFocalProjection",
+    "to": "长焦投影"
+  },
+  {
+    "from": "FullAxis",
+    "to": "完整轴"
+  },
+  {
+    "from": "ClipSpaceAxis",
+    "to": "裁剪空间轴"
+  },
+  {
+    "from": "FinalProjection",
+    "to": "最终投影"
+  },
+  {
+    "from": "ProjectionTelemetry",
+    "to": "投影遥测"
+  },
+  {
+    "from": "TelemetryTiming",
+    "to": "遥测时序"
+  },
+  {
+    "from": "MainProjection",
+    "to": "主投影"
+  },
+  {
+    "from": "Residual",
+    "to": "残留"
+  },
+  {
+    "from": "LongFocal",
+    "to": "长焦"
+  },
+  {
+    "from": "Scatter",
+    "to": "散射"
+  },
+  {
+    "from": "Dispatcher",
+    "to": "调度器"
+  },
+  {
+    "from": "DispatcherVPtr",
+    "to": "调度器虚表指针"
+  },
+  {
+    "from": "DispatcherRuntimeIdentity",
+    "to": "调度器运行时身份"
+  },
+  {
+    "from": "ReceiverRoot",
+    "to": "接收器根节点"
+  },
+  {
+    "from": "ReceiverRootFactory",
+    "to": "接收器根节点工厂"
+  },
+  {
+    "from": "ReceiverRootVTable",
+    "to": "接收器根节点虚表"
+  },
+  {
+    "from": "ReceiverVPtr",
+    "to": "接收器虚表指针"
+  },
+  {
+    "from": "RecordContainer",
+    "to": "记录容器"
+  },
+  {
+    "from": "RecordArray",
+    "to": "记录数组"
+  },
+  {
+    "from": "RecordSparseContainer",
+    "to": "记录稀疏容器"
+  },
+  {
+    "from": "RecordVPtr",
+    "to": "记录虚表指针"
+  },
+  {
+    "from": "PhysicalSlot",
+    "to": "物理槽位"
+  },
+  {
+    "from": "PhysicalSlotLayout",
+    "to": "物理槽位布局"
+  },
+  {
+    "from": "LiveElement",
+    "to": "实时元素"
+  },
+  {
+    "from": "LiveContainer",
+    "to": "实时容器"
+  },
+  {
+    "from": "LivePopulatedContainer",
+    "to": "已填充实时容器"
+  },
+  {
+    "from": "CapacityScan",
+    "to": "容量扫描"
+  },
+  {
+    "from": "FullCapacityScan",
+    "to": "完整容量扫描"
+  },
+  {
+    "from": "SlotEnumeration",
+    "to": "槽位枚举"
+  },
+  {
+    "from": "RuntimeClosure",
+    "to": "运行时闭环"
+  },
+  {
+    "from": "RuntimeReceiverIdentity",
+    "to": "运行时接收器身份"
+  },
+  {
+    "from": "ReceiverIdentity",
+    "to": "接收器身份"
+  },
+  {
+    "from": "ConcreteDynamicObjectIdentity",
+    "to": "具体动态对象身份"
+  },
+  {
+    "from": "ConcreteObjectFamily",
+    "to": "具体对象族"
+  },
+  {
+    "from": "RuntimeRecordIdentitySource",
+    "to": "运行时记录身份来源"
+  },
+  {
+    "from": "RuntimeRecord",
+    "to": "运行时记录"
+  },
+  {
+    "from": "ReceiverRootOwned",
+    "to": "接收器根节点所属"
+  },
+  {
+    "from": "NonDispatcherHits",
+    "to": "非调度器命中"
+  },
+  {
+    "from": "SetterRuntimeExecution",
+    "to": "设置器运行时执行"
+  },
+  {
+    "from": "GPUVAMapping",
+    "to": "GPU虚拟地址映射"
+  },
+  {
+    "from": "GPUMatrixConsumer",
+    "to": "GPU矩阵消费端"
+  },
+  {
+    "from": "CanonicalProjectionMatrix",
+    "to": "标准投影矩阵"
+  },
+  {
+    "from": "CanonicalProjectionConsumer",
+    "to": "标准投影消费端"
+  },
+  {
+    "from": "PersistentView",
+    "to": "持久视图"
+  },
+  {
+    "from": "PerViewCopy",
+    "to": "逐视图拷贝"
+  },
+  {
+    "from": "InProcessTelemetry",
+    "to": "进程内遥测"
+  },
+  {
+    "from": "Witness",
+    "to": "见证"
+  },
+  {
+    "from": "BaselineWitness",
+    "to": "基线见证"
+  },
+  {
+    "from": "SparseContainer",
+    "to": "稀疏容器"
+  },
+  {
+    "from": "HashContainer",
+    "to": "哈希容器"
+  },
+  {
+    "from": "Backlink",
+    "to": "反向链接"
+  },
+  {
+    "from": "HarnessFailure",
+    "to": "测试框架失败"
+  },
+  {
+    "from": "TechnicalNegative",
+    "to": "技术阴性"
+  },
+  {
+    "from": "FrozenStableCore",
+    "to": "冻结稳定核心"
+  },
+  {
+    "from": "ActionRequired",
+    "to": "需要操作"
+  },
+  {
+    "from": "WWInProcessReady",
+    "to": "WW进程内就绪"
+  },
+  {
+    "from": "RuntimeHook",
+    "to": "运行时钩子"
+  },
+  {
+    "from": "CVarToggle",
+    "to": "控制变量开关"
+  },
+  {
+    "from": "RenderLayerDisable",
+    "to": "渲染层禁用"
+  },
+  {
+    "from": "TemporalJitter",
+    "to": "时间抖动"
+  },
+  {
+    "from": "StatusWriteComplete",
+    "to": "状态写入完成"
+  },
+  {
+    "from": "PassOwner",
+    "to": "渲染通道所有者"
+  },
+  {
+    "from": "ParameterLayout",
+    "to": "参数布局"
+  },
+  {
+    "from": "RuntimeReference",
+    "to": "运行时引用"
+  },
+  {
+    "from": "StaticRegistration",
+    "to": "静态注册"
+  },
+  {
+    "from": "RuntimeReferenceTrace",
+    "to": "运行时引用追踪"
+  },
+  {
+    "from": "ImGui",
+    "to": "ImGui界面框架"
+  },
+  {
+    "from": "DearImGui",
+    "to": "Dear ImGui界面框架"
+  },
+  {
+    "from": "Win32GDI",
+    "to": "Win32加GDI"
+  },
+  {
+    "from": "Win32DX11",
+    "to": "Win32加DX11"
+  },
+  {
+    "from": "DirectX11",
+    "to": "DirectX 11"
+  },
+  {
+    "from": "DX11",
+    "to": "DirectX 11"
+  },
+  {
+    "from": "UIBridge",
+    "to": "界面桥接"
+  },
+  {
+    "from": "IPCProtocol",
+    "to": "进程间通信协议"
+  },
+  {
+    "from": "ParameterStateSnapshot",
+    "to": "参数状态快照"
+  },
+  {
+    "from": "CommandDispatch",
+    "to": "命令分发"
+  },
+  {
+    "from": "HiddenCommandWindow",
+    "to": "隐藏命令窗口"
+  },
+  {
+    "from": "CommandReceivingWindow",
+    "to": "命令接收窗口"
+  },
+  {
+    "from": "IndependentWin32Window",
+    "to": "独立Win32窗口"
+  },
+  {
+    "from": "IndependentWindow",
+    "to": "独立窗口"
+  },
+  {
+    "from": "InputFocusArchitecture",
+    "to": "输入焦点架构"
+  },
+  {
+    "from": "FocusArchitecture",
+    "to": "焦点架构"
+  },
+  {
+    "from": "FocusReturn",
+    "to": "焦点返回"
+  },
+  {
+    "from": "MouseCapture",
+    "to": "鼠标捕获"
+  },
+  {
+    "from": "RawInput",
+    "to": "原始输入"
+  },
+  {
+    "from": "MouseLock",
+    "to": "鼠标锁定"
+  },
+  {
+    "from": "CameraControl",
+    "to": "相机控制"
+  },
+  {
+    "from": "UISynchronization",
+    "to": "界面同步"
+  },
+  {
+    "from": "StateSync",
+    "to": "状态同步"
+  },
+  {
+    "from": "RefreshRate",
+    "to": "刷新率"
+  },
+  {
+    "from": "StatePolling",
+    "to": "状态轮询"
+  },
+  {
+    "from": "MessageSynchronization",
+    "to": "消息同步"
+  },
+  {
+    "from": "NoActivate",
+    "to": "不激活窗口"
+  },
+  {
+    "from": "ClickThrough",
+    "to": "鼠标穿透"
+  },
+  {
+    "from": "WindowLifecycle",
+    "to": "窗口生命周期"
+  },
+  {
+    "from": "DeviceCreation",
+    "to": "设备创建"
+  },
+  {
+    "from": "DPIScaling",
+    "to": "DPI缩放"
+  },
+  {
+    "from": "UIInteractionMode",
+    "to": "界面交互模式"
+  },
+  {
+    "from": "CoreUIBridge",
+    "to": "核心界面桥接"
+  },
+  {
+    "from": "GDIRendering",
+    "to": "GDI渲染"
+  },
+  {
+    "from": "ImGuiWindow",
+    "to": "ImGui窗口"
+  },
+  {
+    "from": "DX11Window",
+    "to": "DX11窗口"
+  },
+  {
+    "from": "DirectWrite",
+    "to": "DirectWrite文字渲染"
+  },
+  {
+    "from": "Direct2D",
+    "to": "Direct2D二维渲染"
+  },
+  {
+    "from": "PerMonitorDPI",
+    "to": "每显示器DPI"
+  },
+  {
+    "from": "DPIContext",
+    "to": "DPI上下文"
+  },
+  {
+    "from": "GrayscaleAA",
+    "to": "灰度抗锯齿"
+  },
+  {
+    "from": "AntiAliasing",
+    "to": "抗锯齿"
+  },
+  {
+    "from": "DrawTextW",
+    "to": "文本绘制"
+  },
+  {
+    "from": "FluentIcons",
+    "to": "Fluent图标"
+  },
+  {
+    "from": "HybridRendering",
+    "to": "混合渲染"
+  },
+  {
+    "from": "FontSharpness",
+    "to": "字体锐度"
+  },
+  {
+    "from": "Dashboard",
+    "to": "仪表盘"
+  },
+  {
+    "from": "TestHistory",
+    "to": "测试历史"
+  },
+  {
+    "from": "StatusDistribution",
+    "to": "状态分布"
+  },
+  {
+    "from": "TestTrend",
+    "to": "测试趋势"
+  },
+  {
+    "from": "ResultDistribution",
+    "to": "结果分布"
+  },
+  {
+    "from": "CategoryDistribution",
+    "to": "分类分布"
+  },
+  {
+    "from": "PassRate",
+    "to": "通过率"
+  },
+  {
+    "from": "SegmentGap",
+    "to": "分段间隙"
+  },
+  {
+    "from": "LineCap",
+    "to": "线段端点"
+  },
+  {
+    "from": "ProjectionMatrix",
+    "to": "投影矩阵"
+  },
+  {
+    "from": "AnamorphicGodRayResidualScatter",
+    "to": "变形宽光束残留散射"
+  },
+  {
+    "from": "AnamorphicGodRayResidualLongFocalDiff",
+    "to": "变形宽光束残留长焦差异"
+  },
+  {
+    "from": "AnamorphicGodRay_Residual_LongFocalDiff",
+    "to": "变形宽光束残留长焦差异"
+  },
+  {
+    "from": "AnamorphicGodRay_Residual",
+    "to": "变形宽光束残留"
+  },
+  {
+    "from": "UIFramework",
+    "to": "界面框架"
+  },
+  {
+    "from": "UIImplementation",
+    "to": "界面实现"
+  },
+  {
+    "from": "UI_Implementation",
+    "to": "界面实现"
+  },
+  {
+    "from": "FreeCamUIImplementation",
+    "to": "FreeCam界面实现"
+  },
+  {
+    "from": "FreeCam_UI_Implementation",
+    "to": "FreeCam界面实现"
+  },
+  {
+    "from": "UIShell",
+    "to": "界面外壳"
+  },
+  {
+    "from": "UI_Shell",
+    "to": "界面外壳"
+  },
+  {
+    "from": "MotionShell",
+    "to": "运镜界面外壳"
+  },
+  {
+    "from": "ImGuiMotionShell",
+    "to": "ImGui运镜界面外壳"
+  },
+  {
+    "from": "ImGui_MotionShell",
+    "to": "ImGui运镜界面外壳"
+  },
+  {
+    "from": "RuntimeTemplate",
+    "to": "运行时模板"
+  },
+  {
+    "from": "AutoBuild",
+    "to": "自动构建"
+  },
+  {
+    "from": "DevelopmentKit",
+    "to": "开发套件"
+  },
+  {
+    "from": "DevKit",
+    "to": "开发套件"
+  },
+  {
+    "from": "DirectWriteFont",
+    "to": "DirectWrite字体"
+  },
+  {
+    "from": "UIRuntime",
+    "to": "界面运行时"
+  },
+  {
+    "from": "RuntimeUI",
+    "to": "运行时界面"
+  },
+  {
+    "from": "UISource",
+    "to": "界面源码"
+  },
+  {
+    "from": "UI",
+    "to": "界面"
+  },
+  {
+    "from": "Matrix",
+    "to": "矩阵"
+  },
+  {
+    "from": "Framework",
+    "to": "框架"
+  },
+  {
+    "from": "Implementation",
+    "to": "实现"
+  },
+  {
+    "from": "Shell",
+    "to": "外壳"
+  },
+  {
+    "from": "Sharpness",
+    "to": "锐度"
+  },
+  {
+    "from": "Features",
+    "to": "功能"
+  },
+  {
+    "from": "Functionality",
+    "to": "功能"
+  },
+  {
+    "from": "Functional",
+    "to": "功能性"
+  },
+  {
+    "from": "Module",
+    "to": "模块"
+  },
+  {
+    "from": "Modules",
+    "to": "模块"
+  },
+  {
+    "from": "Capability",
+    "to": "能力"
+  },
+  {
+    "from": "Capabilities",
+    "to": "能力"
+  },
+  {
+    "from": "Option",
+    "to": "选项"
+  },
+  {
+    "from": "Options",
+    "to": "选项"
+  },
+  {
+    "from": "Component",
+    "to": "组件"
+  },
+  {
+    "from": "Components",
+    "to": "组件"
+  },
+  {
+    "from": "Tool",
+    "to": "工具"
+  },
+  {
+    "from": "Tools",
+    "to": "工具"
+  },
+  {
+    "from": "System",
+    "to": "系统"
+  },
+  {
+    "from": "Systems",
+    "to": "系统"
+  },
+  {
+    "from": "Frontend",
+    "to": "前端"
+  },
+  {
+    "from": "Backend",
+    "to": "后端"
+  },
+  {
+    "from": "Interface",
+    "to": "界面"
+  },
+  {
+    "from": "Visualization",
+    "to": "可视化"
+  },
+  {
+    "from": "VisualManager",
+    "to": "可视化管理器"
+  },
+  {
+    "from": "ABCharacterCenter",
+    "to": "AB角色中心点"
+  },
+  {
+    "from": "ABCharacterFacing",
+    "to": "AB角色朝向"
+  },
+  {
+    "from": "ABDollyZoom",
+    "to": "AB希区柯克变焦"
+  },
+  {
+    "from": "ABFOVLink",
+    "to": "AB视场角联动"
+  },
+  {
+    "from": "ABPathArc",
+    "to": "AB弧线路径"
+  },
+  {
+    "from": "CameraCharacterControl",
+    "to": "相机角色控制"
+  },
+  {
+    "from": "CharacterFacing",
+    "to": "角色朝向"
+  },
+  {
+    "from": "CharacterFrame",
+    "to": "角色构图"
+  },
+  {
+    "from": "Director3DVisual",
+    "to": "导演台3D可视化"
+  },
+  {
+    "from": "DirectorStudioData",
+    "to": "导演台数据"
+  },
+  {
+    "from": "DirectorSystem",
+    "to": "导演系统"
+  },
+  {
+    "from": "DirectorUI",
+    "to": "导演台界面"
+  },
+  {
+    "from": "LayerManager",
+    "to": "层级管理器"
+  },
+  {
+    "from": "MotionRecording",
+    "to": "运镜录制"
+  },
+  {
+    "from": "MotionWorkflow",
+    "to": "运镜流程"
+  },
+  {
+    "from": "MultiPointMotion",
+    "to": "多点运镜"
+  },
+  {
+    "from": "NativeImmersive",
+    "to": "原生沉浸模式"
+  },
+  {
+    "from": "OrientationBinding",
+    "to": "朝向绑定"
+  },
+  {
+    "from": "SDKVerify",
+    "to": "SDK验证"
+  },
+  {
+    "from": "WeatherUX",
+    "to": "天气交互体验"
+  },
+  {
+    "from": "UICursorAFGuard",
+    "to": "界面光标焦点保护"
+  },
+  {
+    "from": "LookAtHandoffBlend",
+    "to": "看镜头交接混合"
+  },
+  {
+    "from": "LookAtInputFlush",
+    "to": "看镜头输入清空"
+  },
+  {
+    "from": "LookAtNativeAlphaHandoff",
+    "to": "看镜头原生Alpha交接"
+  },
+  {
+    "from": "LookAtNativeBehavior",
+    "to": "看镜头原生行为"
+  },
+  {
+    "from": "LookAtNativeWitness",
+    "to": "看镜头原生见证"
+  },
+  {
+    "from": "LookAtFocusDiff",
+    "to": "看镜头焦点差分"
+  },
+  {
+    "from": "LookAtFocusHandoff",
+    "to": "看镜头焦点交接"
+  },
+  {
+    "from": "LookAtFocusIsolation",
+    "to": "看镜头焦点隔离"
+  },
+  {
+    "from": "LookAtGameThreadHandoff",
+    "to": "看镜头游戏线程交接"
+  },
+  {
+    "from": "LookAtOffTrace",
+    "to": "看镜头关闭追踪"
+  },
+  {
+    "from": "LookAtPoseDiff",
+    "to": "看镜头姿态差分"
+  },
+  {
+    "from": "LegacyUiCleanup",
+    "to": "旧版界面清理"
+  },
+  {
+    "from": "LookAtHeadPin",
+    "to": "看镜头头部固定"
+  },
+  {
+    "from": "LookAtRange",
+    "to": "看镜头范围"
+  },
+  {
+    "from": "LookAtActionResume",
+    "to": "看镜头动作恢复"
+  },
+  {
+    "from": "LookAtActionResumeBlend",
+    "to": "看镜头动作恢复混合"
+  },
+  {
+    "from": "LookAtActionResumeGuard",
+    "to": "看镜头动作恢复保护"
+  },
+  {
+    "from": "LookAtActionAlphaEdgeRearm",
+    "to": "看镜头动作Alpha边沿重触发"
+  },
+  {
+    "from": "LookAtActionAlphaEdgeRearmTune",
+    "to": "看镜头动作Alpha边沿重触发调校"
+  },
+  {
+    "from": "LookAtActionComponentPoseLinkTrace",
+    "to": "看镜头动作组件姿态链路追踪"
+  },
+  {
+    "from": "LookAtActionFeedbackRotateLinkTrace",
+    "to": "看镜头动作反馈旋转链路追踪"
+  },
+  {
+    "from": "LookAtActionLayerTrace",
+    "to": "看镜头动作层追踪"
+  },
+  {
+    "from": "LookAtActionModifyBoneLinkTrace",
+    "to": "看镜头动作修改骨骼链路追踪"
+  },
+  {
+    "from": "LookAtActionNodeTrace",
+    "to": "看镜头动作节点追踪"
+  },
+  {
+    "from": "LookAtActionSightLockAlphaInputResume",
+    "to": "看镜头动作视线锁定Alpha输入恢复"
+  },
+  {
+    "from": "LookAtActionSightLockAlphaResume",
+    "to": "看镜头动作视线锁定Alpha恢复"
+  },
+  {
+    "from": "LookAtActionSightLockAlphaSourceTrace",
+    "to": "看镜头动作视线锁定Alpha来源追踪"
+  },
+  {
+    "from": "LookAtActionSightLockLateTickResume",
+    "to": "看镜头动作视线锁定后置Tick恢复"
+  },
+  {
+    "from": "LookAtActionSightLockPhaseSnapshot",
+    "to": "看镜头动作视线锁定阶段快照"
+  },
+  {
+    "from": "LookAtActionSightLockPhaseTrace",
+    "to": "看镜头动作视线锁定阶段追踪"
+  },
+  {
+    "from": "LookAtActionSightLockPhaseValueTrace",
+    "to": "看镜头动作视线锁定阶段值追踪"
+  },
+  {
+    "from": "LookAtActionSightLockRuntimeTrace",
+    "to": "看镜头动作视线锁定运行时追踪"
+  },
+  {
+    "from": "LookAtActionSightLockStructReflect",
+    "to": "看镜头动作视线锁定结构反射"
+  },
+  {
+    "from": "LookAtActionSightLockTrace",
+    "to": "看镜头动作视线锁定追踪"
+  },
+  {
+    "from": "LookAtActionSlotRebind",
+    "to": "看镜头动作槽位重新绑定"
+  },
+  {
+    "from": "LookAtActionSlotResumeBlend",
+    "to": "看镜头动作槽位恢复混合"
+  },
+  {
+    "from": "LookAtActionSlotTargetVectorTrace",
+    "to": "看镜头动作槽位目标向量追踪"
+  },
+  {
+    "from": "LookAtActionSlotVectorNormalize",
+    "to": "看镜头动作槽位向量归一化"
+  },
+  {
+    "from": "LookAtActionCombineCurvesLayout",
+    "to": "看镜头动作曲线合并布局"
+  },
+  {
+    "from": "LookAtActionCombineCurvesTrace",
+    "to": "看镜头动作曲线合并追踪"
+  },
+  {
+    "from": "LookAtActionFeedbackModifyBoneLinkTrace",
+    "to": "看镜头动作反馈修改骨骼链路追踪"
+  },
+  {
+    "from": "LookAtActionLinkedAnimLayerArrayFingerprint",
+    "to": "看镜头动作链接动画层数组指纹"
+  },
+  {
+    "from": "LookAtActionLinkedAnimLayerCandidateTrace",
+    "to": "看镜头动作链接动画层候选追踪"
+  },
+  {
+    "from": "LookAtActionLinkedAnimLayerLayout",
+    "to": "看镜头动作链接动画层布局"
+  },
+  {
+    "from": "LookAtActionLinkedInputPoseCandidateTrace",
+    "to": "看镜头动作链接输入姿态候选追踪"
+  },
+  {
+    "from": "LookAtActionLinkedInputPoseLayout",
+    "to": "看镜头动作链接输入姿态布局"
+  },
+  {
+    "from": "LookAtActionLinkedInputPoseLinkTrace",
+    "to": "看镜头动作链接输入姿态链路追踪"
+  },
+  {
+    "from": "LookAtActionLinkedRootLinkTrace",
+    "to": "看镜头动作链接根节点链路追踪"
+  },
+  {
+    "from": "LookAtActionLocalToComponentSpaceLinkTrace",
+    "to": "看镜头动作局部到组件空间链路追踪"
+  },
+  {
+    "from": "LookAtActionPosePhaseCorrelation",
+    "to": "看镜头动作姿态阶段关联"
+  },
+  {
+    "from": "LookAtActionSequencePlayerTrace",
+    "to": "看镜头动作序列播放器追踪"
+  },
+  {
+    "from": "LookAtActionThirdModifyBoneLinkTrace",
+    "to": "看镜头动作第三修改骨骼链路追踪"
+  },
+  {
+    "from": "Director",
+    "to": "导演台"
+  },
+  {
+    "from": "Handoff",
+    "to": "交接"
+  },
+  {
+    "from": "Rearm",
+    "to": "重触发"
+  },
+  {
+    "from": "Guard",
+    "to": "保护"
+  },
+  {
+    "from": "Facing",
+    "to": "朝向"
+  },
+  {
+    "from": "Recording",
+    "to": "录制"
+  },
+  {
+    "from": "Workflow",
+    "to": "流程"
+  },
+  {
+    "from": "Flush",
+    "to": "清空"
+  },
+  {
+    "from": "Range",
+    "to": "范围"
+  },
+  {
+    "from": "AlphaEdge",
+    "to": "Alpha边沿"
+  },
+  {
+    "from": "HeadPin",
+    "to": "头部固定"
+  },
+  {
+    "from": "Normalize",
+    "to": "归一化"
+  },
+  {
+    "from": "PhaseSnapshot",
+    "to": "阶段快照"
+  },
+  {
+    "from": "World",
+    "to": "世界"
+  },
+  {
+    "from": "Streaming",
+    "to": "流送"
+  },
+  {
+    "from": "Depth",
+    "to": "深度"
+  },
+  {
+    "from": "Output",
+    "to": "输出"
+  },
+  {
+    "from": "Lens",
+    "to": "镜头"
+  },
+  {
+    "from": "Sequencer",
+    "to": "序列器"
+  },
+  {
+    "from": "Product",
+    "to": "产品化"
+  },
+  {
+    "from": "HighRes",
+    "to": "高分辨率"
+  },
+  {
+    "from": "Photo",
+    "to": "拍照"
+  },
+  {
+    "from": "Scene",
+    "to": "场景"
+  },
+  {
+    "from": "Frame",
+    "to": "帧"
+  },
+  {
+    "from": "Anchor",
+    "to": "锚点"
+  },
+  {
+    "from": "Confirm",
+    "to": "确认"
+  },
+  {
+    "from": "Registry",
+    "to": "注册机制"
+  },
+  {
+    "from": "Capture",
+    "to": "拍摄"
+  },
+  {
+    "from": "Workspace",
+    "to": "工作区"
+  },
+  {
+    "from": "Input",
+    "to": "输入"
+  },
+  {
+    "from": "Firewall",
+    "to": "防火墙"
+  },
+  {
+    "from": "Family",
+    "to": "族"
+  },
+  {
+    "from": "Visual",
+    "to": "可视"
+  },
+  {
+    "from": "Global",
+    "to": "全局"
+  },
+  {
+    "from": "Hider",
+    "to": "隐藏器"
+  },
+  {
+    "from": "Queue",
+    "to": "队列"
+  },
+  {
+    "from": "Broker",
+    "to": "代理"
+  },
+  {
+    "from": "Readback",
+    "to": "回读"
+  },
+  {
+    "from": "Checkpoint",
+    "to": "检查点"
+  },
+  {
+    "from": "Offline",
+    "to": "离线"
+  },
+  {
+    "from": "Linear",
+    "to": "线性"
+  },
+  {
+    "from": "Pixel",
+    "to": "像素"
+  },
+  {
+    "from": "Export",
+    "to": "导出"
+  },
+  {
+    "from": "Merge",
+    "to": "合并"
+  },
+  {
+    "from": "Integrated",
+    "to": "集成"
+  },
+  {
+    "from": "Auto",
+    "to": "自动"
+  },
+  {
+    "from": "Classify",
+    "to": "分类"
+  },
+  {
+    "from": "Library",
+    "to": "资料库"
+  },
+  {
+    "from": "Lighting",
+    "to": "灯光"
+  },
+  {
+    "from": "Gamepad",
+    "to": "手柄"
+  },
+  {
+    "from": "Upstream",
+    "to": "上游"
+  },
+  {
+    "from": "Controller",
+    "to": "控制器"
+  },
+  {
+    "from": "Core",
+    "to": "核心"
+  },
+  {
+    "from": "Font",
+    "to": "字体"
   }
 ]
